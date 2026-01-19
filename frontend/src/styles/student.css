@@ -1,0 +1,44 @@
+/* frontend/src/styles/student.css */
+
+.student-dashboard {
+    padding: 2rem;
+    background-color: #f8fafc;
+    min-height: 100vh;
+}
+
+.kpi-card-student {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s;
+    height: 100%;
+}
+
+.kpi-card-student:hover {
+    transform: translateY(-4px);
+}
+
+.table-container-student {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.fee-status-paid {
+    color: #166534;
+    background-color: #dcfce7;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-weight: 600;
+    font-size: 0.875rem;
+}
+
+.fee-status-pending {
+    color: #991b1b;
+    background-color: #fee2e2;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-weight: 600;
+    font-size: 0.875rem;
+}

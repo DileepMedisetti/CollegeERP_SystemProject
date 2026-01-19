@@ -1,0 +1,13 @@
+/* frontend/src/styles/hod.css */
+
+.hod-dashboard {
+    padding: 2rem;
+    background-color: #fff7ed;
+    /* Light Orange Tint */
+}
+
+.dept-stats-card {
+    background: white;
+    border-radius: 8px;
+    border: 1px solid #fed7aa;
+}

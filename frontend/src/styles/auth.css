@@ -1,0 +1,96 @@
+/* frontend/src/styles/auth.css */
+
+/* Global Reset for Auth Pages */
+.auth-container {
+    max-width: 900px !important;
+    padding: 2rem;
+}
+
+.auth-paper {
+    padding: 3rem !important;
+    border-radius: 12px !important;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05) !important;
+}
+
+/* Typography Overrides */
+.auth-title {
+    font-weight: 800 !important;
+    color: #1e293b;
+    margin-bottom: 0.5rem !important;
+}
+
+.auth-subtitle {
+    color: #64748b;
+    margin-bottom: 2rem !important;
+}
+
+/* Form Controls - The Fix for "Squeezed" Inputs */
+.auth-field fieldset {
+    border-color: #e2e8f0;
+}
+
+.auth-field .MuiInputBase-root {
+    height: 54px;
+    /* Taller inputs */
+    font-size: 1.05rem;
+}
+
+.auth-field .MuiInputLabel-root {
+    font-size: 0.95rem;
+    color: #64748b;
+    top: -2px;
+    /* Slight adjustment for taller input */
+}
+
+/* Fix for Select Alignment */
+.auth-field .MuiSelect-select {
+    display: flex !important;
+    align-items: center !important;
+    padding-top: 0 !important;
+    padding-bottom: 0 !important;
+    height: 100% !important;
+}
+
+/* Button Styling */
+.auth-btn {
+    height: 50px;
+    font-size: 1.1rem !important;
+    font-weight: 600 !important;
+    text-transform: none !important;
+    background-color: #4f46e5 !important;
+    box-shadow: 0 4px 6px -1px rgba(79, 70, 229, 0.2);
+}
+
+.auth-btn:hover {
+    background-color: #4338ca !important;
+}
+
+/* Grid Layout Fixes */
+/* Grid Layout Fixes */
+.auth-grid-item {
+    padding-top: 16px !important;
+    /* Force full width to prevent any column behavior */
+    width: 100% !important;
+    max-width: 100% !important;
+    flex-basis: 100% !important;
+}
+
+/* Ensure TextFields take full width of the grid item */
+.auth-field {
+    width: 100% !important;
+}
+
+/* Role Selection Specifics */
+.role-btn-student {
+    background-color: #4f46e5 !important;
+    color: white !important;
+    padding: 1rem 3rem !important;
+    font-size: 1.2rem !important;
+}
+
+.role-btn-faculty {
+    color: #4f46e5 !important;
+    border-color: #4f46e5 !important;
+    padding: 1rem 3rem !important;
+    font-size: 1.2rem !important;
+}

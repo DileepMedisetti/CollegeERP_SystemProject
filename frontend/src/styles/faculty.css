@@ -1,0 +1,18 @@
+/* frontend/src/styles/faculty.css */
+
+.faculty-dashboard {
+    padding: 2rem;
+    background-color: #f8fafc;
+}
+
+.subject-card {
+    border-left: 4px solid #4f46e5;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.action-btn {
+    text-transform: none;
+    font-weight: 600;
+}

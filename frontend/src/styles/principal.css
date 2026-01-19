@@ -1,0 +1,12 @@
+/* frontend/src/styles/principal.css */
+
+.principal-dashboard {
+    padding: 2rem;
+    background-color: #f1f5f9;
+}
+
+.control-panel-card {
+    background: #1e293b;
+    color: white;
+    border-radius: 12px;
+}
